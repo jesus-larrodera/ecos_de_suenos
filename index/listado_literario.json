@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cuento_001",
+    "titulo": "El dragón dormido",
+    "autor": "Jesús L. Lázaro",
+    "categoria": "Relato",
+    "genero": "Fantasía",
+    "edad": "+6",
+    "coleccion": "Historias del Bosque",
+    "imagen": "dragon.webp"
+  },
+  {
+    "id": "cuento_002",
+    "titulo": "La estrella viajera",
+    "autor": "Jesús L. Lázaro",
+    "categoria": "Relato",
+    "genero": "Aventura",
+    "edad": "+9",
+    "coleccion": "",
+    "imagen": "estrella.webp"
+  }
+]
